@@ -1,0 +1,76 @@
+
+.income-content-area {
+  flex: 1;                     /* Fill available space next to sidebar */
+  background-color: #fff;      /* White background */
+  padding: 30px;
+}
+.income-form {
+    margin-left:10px;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #ddd;
+  border-radius: 10px;         /* Rounded corners */
+  background-color: #f9f9f9;   /* Light background */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Soft shadow */
+  font-family: Arial, sans-serif;
+}
+
+.income-form h2 {
+margin-left: 15px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.income-form div {
+    flex: auto;
+    margin-left: 15px;
+  margin-bottom: 15px;
+}
+
+.income-form label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 6px;
+  color: #555;
+}
+
+.income-form input {
+  width: 50%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border 0.3s ease;
+}
+
+.income-form input:focus {
+  border-color: #4a90e2;   /* Blue highlight on focus */
+  outline: none;
+}
+
+.currency-dropdown{
+    width: 51.5%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border 0.3s ease;
+}
+
+.incomeButton {
+  width: 200px;
+  height: 50px;
+  padding: 12px;
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.incomeButton:hover {
+  background-color: #357abd;   /* Darker blue on hover */
+}

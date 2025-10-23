@@ -1,0 +1,76 @@
+
+.expense-content-area {
+  flex: 1;                     /* Fill available space next to sidebar */
+  background-color: #fff;      /* White background */
+  padding: 30px;
+}
+.expense-form {
+    margin-left:10px;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #ddd;
+  border-radius: 10px;         /* Rounded corners */
+  background-color: #f9f9f9;   /* Light background */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Soft shadow */
+  font-family: Arial, sans-serif;
+}
+
+.expense-form h2 {
+margin-left: 15px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.expense-form div {
+    flex: auto;
+    margin-left: 15px;
+  margin-bottom: 15px;
+}
+
+.expense-form label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 6px;
+  color: #555;
+}
+
+.expense-form input {
+  width: 50%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border 0.3s ease;
+}
+
+.expense-form input:focus {
+  border-color: #4a90e2;   /* Blue highlight on focus */
+  outline: none;
+}
+
+.currency-dropdown{
+    width: 51.5%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border 0.3s ease;
+}
+
+.expenseButton {
+  width: 200px;
+  height: 50px;
+  padding: 12px;
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.expenseButton:hover {
+  background-color: #357abd;   /* Darker blue on hover */
+}

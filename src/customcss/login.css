@@ -1,0 +1,13 @@
+.leftAlignment{
+    float: left;
+}
+.login-container {
+  max-width: 450px;
+  margin: auto;
+  margin-top: 10%;
+  padding: 1rem;
+  text-align: center;
+}
+.login-text-color{
+  color: azure;
+}

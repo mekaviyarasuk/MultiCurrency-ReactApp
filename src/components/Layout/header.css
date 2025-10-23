@@ -1,0 +1,28 @@
+.oldheader{
+    width: 100%;
+    background-color: transparent;
+    color:#fff;
+    margin-top: 0px;
+}
+
+.header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+     color:#fff;
+    width: 70%;
+    float: right;
+}
+
+.header h1{
+    justify-content: center;
+    align-items: center;
+}
+.header a{
+    padding: 15px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 20px;
+    margin-left: 20px;
+}
